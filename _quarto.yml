@@ -12,7 +12,7 @@ website:
       - href: labs.qmd
         text: Labs
       - href: projects/microps/microps.qmd
-        text: MicroPS
+        text: Digikart
       - href: resources.qmd
         text: Resouces
         
